@@ -1,0 +1,30 @@
+# node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# env & secrets
+.env
+.env.local        # e.g. .env.local, .env.production
+frontend/.env.local
+backend/.env
+
+# build output
+.next/
+out/
+dist/
+build/
+coverage/
+.cache/
+.vercel/
+.next-static/
+.next-turbo/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
